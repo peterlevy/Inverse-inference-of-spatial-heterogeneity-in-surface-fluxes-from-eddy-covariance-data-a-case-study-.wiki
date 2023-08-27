@@ -1,7 +1,7 @@
 # Main menu
 * [Home](home)
-* [Introduction](Introduction)
-* [Methods](Methods)
+* [01 Introduction](Introduction)
+* [02 Methods](Methods)
 * [Discussion](Discussion)
 
 [home]: https://github.com/Inverse-inference-of-spatial-heterogeneity-in-surface-fluxes-from-eddy-covariance-data-a-case-study-/wiki/
