@@ -1,4 +1,4 @@
-### Some details
+# Some details
 described here
 
 ### More details
